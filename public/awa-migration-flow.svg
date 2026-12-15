@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="590" viewBox="0 0 1440 590" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="35" x2="1310" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FAFF"/>
+      <stop offset="1" stop-color="#F4F8FC"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="425" y1="170" x2="1020" y2="505" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFD"/>
+    </linearGradient>
+    <filter id="shadow" x="347" y="126" width="746" height="420" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="15"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.06 0 0 0 0 0.13 0 0 0 0 0.24 0 0 0 0.13 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="590" rx="26" fill="url(#background)"/>
+  <circle cx="718" cy="292" r="205" fill="#E8F1FF" fill-opacity=".52"/>
+  <path d="M253 275H438" stroke="#3478F6" stroke-width="2.5" stroke-dasharray="7 8"/>
+  <path d="M1000 275H1187" stroke="#3478F6" stroke-width="2.5" stroke-dasharray="7 8"/>
+  <path d="m429 266 10 9-10 9" stroke="#3478F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m1178 266 10 9-10 9" stroke="#3478F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g>
+    <rect x="76" y="208" width="177" height="138" rx="18" fill="#fff" stroke="#E3EAF4"/>
+    <rect x="96" y="228" width="137" height="79" rx="9" fill="#F2F6FC"/>
+    <rect x="109" y="241" width="37" height="52" rx="5" fill="#DBEAFE"/>
+    <path d="M117 281c6-11 13-16 20-16 4 0 7 2 9 5v17h-29v-6Z" fill="#7AA7F8"/>
+    <rect x="155" y="243" width="61" height="7" rx="3.5" fill="#B8C6D9"/>
+    <rect x="155" y="257" width="48" height="6" rx="3" fill="#D1DCEB"/>
+    <rect x="155" y="270" width="54" height="6" rx="3" fill="#D1DCEB"/>
+    <rect x="155" y="283" width="30" height="6" rx="3" fill="#D1DCEB"/>
+    <circle cx="110" cy="221" r="2" fill="#AAB8CB"/>
+    <circle cx="118" cy="221" r="2" fill="#AAB8CB"/>
+    <text x="164.5" y="329" fill="#344054" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">SOURCE WORDPRESS SITE</text>
+    <rect x="138" y="367" width="54" height="27" rx="13.5" fill="#E8F1FF"/>
+    <text x="165" y="385" fill="#2563EB" font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">SOURCE</text>
+  </g>
+
+  <g>
+    <rect x="1187" y="208" width="177" height="138" rx="18" fill="#fff" stroke="#E3EAF4"/>
+    <rect x="1207" y="228" width="137" height="79" rx="9" fill="#F2F6FC"/>
+    <rect x="1220" y="241" width="37" height="52" rx="5" fill="#D9F4EA"/>
+    <path d="M1228 281c6-11 13-16 20-16 4 0 7 2 9 5v17h-29v-6Z" fill="#61C79D"/>
+    <rect x="1266" y="243" width="61" height="7" rx="3.5" fill="#B8C6D9"/>
+    <rect x="1266" y="257" width="48" height="6" rx="3" fill="#D1DCEB"/>
+    <rect x="1266" y="270" width="54" height="6" rx="3" fill="#D1DCEB"/>
+    <rect x="1266" y="283" width="30" height="6" rx="3" fill="#D1DCEB"/>
+    <circle cx="1221" cy="221" r="2" fill="#AAB8CB"/>
+    <circle cx="1229" cy="221" r="2" fill="#AAB8CB"/>
+    <text x="1275.5" y="329" fill="#344054" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">DESTINATION SITE</text>
+    <rect x="1246" y="367" width="54" height="27" rx="13.5" fill="#E5F8EF"/>
+    <text x="1273" y="385" fill="#07824E" font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">READY</text>
+    <circle cx="1344" cy="216" r="13" fill="#12B76A"/>
+    <path d="m1338 216 4 4 8-8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="377" y="156" width="686" height="350" rx="15" fill="url(#panel)"/>
+    <path d="M392 156h656a15 15 0 0 1 15 15v31H377v-31a15 15 0 0 1 15-15Z" fill="#111B2D"/>
+    <circle cx="399" cy="181" r="4" fill="#F97066"/>
+    <circle cx="414" cy="181" r="4" fill="#FDB022"/>
+    <circle cx="429" cy="181" r="4" fill="#32D583"/>
+    <rect x="466" y="173" width="186" height="16" rx="8" fill="#24324A"/>
+    <text x="559" y="184.5" fill="#CAD5E4" font-family="Arial, sans-serif" font-size="9" font-weight="600" text-anchor="middle">AWA MIGRATION WORKSPACE</text>
+    <circle cx="1025" cy="181" r="10" fill="#35435B"/>
+    <path d="M1021 181h8m-4-4v8" stroke="#E6EDF7" stroke-width="1.5" stroke-linecap="round"/>
+
+    <rect x="377" y="202" width="134" height="304" fill="#172337"/>
+    <path d="M404 232 414 222l10 10-10 10-10-10Z" fill="#2F75F6"/>
+    <path d="m412 229 4-4m-5 8 7-7" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="434" y="236" fill="#F7FAFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">AWA Migration</text>
+    <rect x="393" y="258" width="102" height="30" rx="7" fill="#253650"/>
+    <circle cx="407" cy="273" r="4" fill="#61A0FF"/>
+    <text x="418" y="276" fill="#F0F5FC" font-family="Arial, sans-serif" font-size="9" font-weight="600">Overview</text>
+    <circle cx="407" cy="309" r="4" fill="#8393AA"/>
+    <text x="418" y="312" fill="#BAC6D7" font-family="Arial, sans-serif" font-size="9">Export</text>
+    <circle cx="407" cy="345" r="4" fill="#8393AA"/>
+    <text x="418" y="348" fill="#BAC6D7" font-family="Arial, sans-serif" font-size="9">Import</text>
+    <circle cx="407" cy="381" r="4" fill="#8393AA"/>
+    <text x="418" y="384" fill="#BAC6D7" font-family="Arial, sans-serif" font-size="9">Backups</text>
+    <rect x="394" y="464" width="8" height="8" rx="4" fill="#32D583"/>
+    <text x="407" y="471" fill="#BAC6D7" font-family="Arial, sans-serif" font-size="8">Workspace ready</text>
+
+    <rect x="511" y="202" width="552" height="304" fill="#F9FBFE"/>
+    <text x="540" y="238" fill="#667085" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1.2">MIGRATION WORKFLOW</text>
+    <text x="540" y="260" fill="#172337" font-family="Arial, sans-serif" font-size="17" font-weight="700">Your site, ready to move</text>
+    <rect x="925" y="224" width="105" height="26" rx="13" fill="#ECFDF3"/>
+    <circle cx="941" cy="237" r="4" fill="#12B76A"/>
+    <text x="951" y="240" fill="#067647" font-family="Arial, sans-serif" font-size="9" font-weight="700">Safety enabled</text>
+
+    <rect x="540" y="282" width="494" height="93" rx="10" fill="#fff" stroke="#E5EAF2"/>
+    <text x="558" y="304" fill="#667085" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">SITE TRANSFER</text>
+    <text x="558" y="326" fill="#172337" font-family="Arial, sans-serif" font-size="12" font-weight="700">Archive migration</text>
+    <rect x="904" y="294" width="111" height="21" rx="10.5" fill="#EFF6FF"/>
+    <text x="959.5" y="308" fill="#2563EB" font-family="Arial, sans-serif" font-size="8" font-weight="700" text-anchor="middle">EXPORT → IMPORT</text>
+    <rect x="558" y="342" width="116" height="20" rx="6" fill="#F2F6FC"/>
+    <circle cx="570" cy="352" r="4" fill="#12B76A"/>
+    <text x="579" y="355" fill="#475467" font-family="Arial, sans-serif" font-size="8">Create verified archive</text>
+    <rect x="682" y="342" width="106" height="20" rx="6" fill="#F2F6FC"/>
+    <circle cx="694" cy="352" r="4" fill="#3478F6"/>
+    <text x="703" y="355" fill="#475467" font-family="Arial, sans-serif" font-size="8">Transfer safely</text>
+    <rect x="796" y="342" width="127" height="20" rx="6" fill="#F2F6FC"/>
+    <circle cx="808" cy="352" r="4" fill="#A6B2C2"/>
+    <text x="817" y="355" fill="#475467" font-family="Arial, sans-serif" font-size="8">Restore destination</text>
+
+    <rect x="540" y="391" width="238" height="91" rx="9" fill="#fff" stroke="#E5EAF2"/>
+    <rect x="558" y="407" width="28" height="28" rx="8" fill="#EFF6FF"/>
+    <path d="M567 421h10m-5-5v10" stroke="#3478F6" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="596" y="418" fill="#667085" font-family="Arial, sans-serif" font-size="8" font-weight="700">TRANSFER METHOD</text>
+    <text x="558" y="456" fill="#172337" font-family="Arial, sans-serif" font-size="11" font-weight="700">Archive or direct</text>
+    <text x="558" y="471" fill="#667085" font-family="Arial, sans-serif" font-size="8">Choose the workflow that fits</text>
+    <rect x="794" y="391" width="240" height="91" rx="9" fill="#fff" stroke="#E5EAF2"/>
+    <rect x="812" y="407" width="28" height="28" rx="8" fill="#ECFDF3"/>
+    <path d="m820 421 4 4 8-9" stroke="#12B76A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="850" y="418" fill="#667085" font-family="Arial, sans-serif" font-size="8" font-weight="700">SAFETY CHECK</text>
+    <text x="812" y="456" fill="#172337" font-family="Arial, sans-serif" font-size="11" font-weight="700">Backup before changes</text>
+    <text x="812" y="471" fill="#667085" font-family="Arial, sans-serif" font-size="8">A restore point is ready</text>
+  </g>
+
+  <g>
+    <rect x="509" y="88" width="154" height="42" rx="10" fill="#fff" stroke="#E3EAF4"/>
+    <circle cx="530" cy="109" r="8" fill="#E8F1FF"/>
+    <path d="M530 104v6l4 2" stroke="#3478F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="545" y="106" fill="#344054" font-family="Arial, sans-serif" font-size="9" font-weight="700">VERIFIED ARCHIVE</text>
+    <text x="545" y="119" fill="#667085" font-family="Arial, sans-serif" font-size="8">Files + database</text>
+    <path d="M586 130v22" stroke="#B6C7E0" stroke-width="1.5" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="777" y="88" width="154" height="42" rx="10" fill="#fff" stroke="#E3EAF4"/>
+    <circle cx="798" cy="109" r="8" fill="#E5F8EF"/>
+    <path d="m794 109 3 3 5-6" stroke="#12B76A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="813" y="106" fill="#344054" font-family="Arial, sans-serif" font-size="9" font-weight="700">RESTORE POINT</text>
+    <text x="813" y="119" fill="#667085" font-family="Arial, sans-serif" font-size="8">Ready before changes</text>
+    <path d="M854 130v22" stroke="#B6C7E0" stroke-width="1.5" stroke-dasharray="3 4"/>
+  </g>
+  <text x="720" y="559" fill="#667085" font-family="Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">A clear path from your source site to a ready-to-use destination.</text>
+</svg>

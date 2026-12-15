@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" fill="none">
+  <defs>
+    <linearGradient id="background" x1="63" y1="22" x2="653" y2="482" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF8F2"/>
+      <stop offset="1" stop-color="#F6F1E9"/>
+    </linearGradient>
+    <linearGradient id="preview" x1="110" y1="140" x2="388" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7E0"/>
+      <stop offset="1" stop-color="#FFD8CE"/>
+    </linearGradient>
+    <filter id="shadow" x="48" y="62" width="492" height="374" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="10"/>
+      <feGaussianBlur stdDeviation="12"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.06 0 0 0 0 0.13 0 0 0 0 0.24 0 0 0 0.14 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="720" height="500" rx="26" fill="url(#background)"/>
+  <circle cx="570" cy="96" r="115" fill="#FBE8D4" fill-opacity=".72"/>
+  <circle cx="136" cy="423" r="80" fill="#E6F7F1" fill-opacity=".75"/>
+
+  <g filter="url(#shadow)">
+    <rect x="76" y="92" width="389" height="284" rx="13" fill="#fff"/>
+    <path d="M89 92h363a13 13 0 0 1 13 13v25H76v-25a13 13 0 0 1 13-13Z" fill="#172337"/>
+    <circle cx="96" cy="112" r="4" fill="#F97066"/>
+    <circle cx="111" cy="112" r="4" fill="#FDB022"/>
+    <circle cx="126" cy="112" r="4" fill="#32D583"/>
+    <rect x="155" y="104" width="168" height="16" rx="8" fill="#273750"/>
+    <text x="239" y="115.5" fill="#CAD5E4" font-family="Arial, sans-serif" font-size="8" font-weight="600" text-anchor="middle">WORDPRESS SITE PREVIEW</text>
+
+    <rect x="76" y="130" width="389" height="246" fill="#fff"/>
+    <rect x="96" y="150" width="349" height="139" rx="8" fill="url(#preview)"/>
+    <rect x="116" y="168" width="112" height="7" rx="3.5" fill="#75A2EB"/>
+    <rect x="116" y="184" width="185" height="15" rx="7.5" fill="#243A5B"/>
+    <rect x="116" y="207" width="147" height="6" rx="3" fill="#9AAFCB"/>
+    <rect x="116" y="219" width="125" height="6" rx="3" fill="#9AAFCB"/>
+    <rect x="116" y="241" width="86" height="24" rx="7" fill="#3478F6"/>
+    <text x="159" y="256" fill="#fff" font-family="Arial, sans-serif" font-size="8" font-weight="700" text-anchor="middle">SITE CONTENT</text>
+    <rect x="327" y="161" width="99" height="111" rx="8" fill="#FFFFFFA6"/>
+    <rect x="338" y="173" width="77" height="52" rx="5" fill="#C9DBF5"/>
+    <circle cx="377" cy="194" r="12" fill="#F4B39C"/>
+    <path d="M343 220c9-16 19-22 31-22 16 0 27 9 36 27h-67v-5Z" fill="#E9957C"/>
+    <rect x="338" y="234" width="60" height="5" rx="2.5" fill="#AEBFD5"/>
+    <rect x="338" y="245" width="45" height="5" rx="2.5" fill="#CAD6E5"/>
+    <rect x="96" y="307" width="349" height="49" rx="8" fill="#F8FAFD"/>
+    <circle cx="119" cy="330" r="11" fill="#E5F8EF"/>
+    <path d="m114 330 4 4 7-8" stroke="#12B76A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="140" y="327" fill="#344054" font-family="Arial, sans-serif" font-size="9" font-weight="700">Latest safety backup</text>
+    <text x="140" y="342" fill="#667085" font-family="Arial, sans-serif" font-size="8">Files and database are protected</text>
+    <rect x="361" y="321" width="66" height="19" rx="6" fill="#E8F1FF"/>
+    <text x="394" y="334" fill="#2563EB" font-family="Arial, sans-serif" font-size="8" font-weight="700" text-anchor="middle">VERIFIED</text>
+  </g>
+
+  <path d="M383 340c-11 24-28 37-48 41" stroke="#3478F6" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+  <path d="m340 372-8 10 12 3" stroke="#3478F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g>
+    <rect x="356" y="255" width="296" height="204" rx="15" fill="#fff" stroke="#E3EAF4"/>
+    <rect x="375" y="274" width="33" height="33" rx="10" fill="#EFF6FF"/>
+    <path d="M392 282a9 9 0 1 0 8 13" stroke="#3478F6" stroke-width="2" stroke-linecap="round"/>
+    <path d="m397 281 4 1-1 5" stroke="#3478F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="420" y="286" fill="#667085" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">RESTORE POINTS</text>
+    <text x="420" y="301" fill="#172337" font-family="Arial, sans-serif" font-size="11" font-weight="700">Choose a recovery point</text>
+    <rect x="375" y="319" width="258" height="1" fill="#E8EDF4"/>
+
+    <rect x="375" y="333" width="258" height="31" rx="7" fill="#F8FAFD"/>
+    <circle cx="391" cy="348.5" r="5" fill="#12B76A"/>
+    <text x="404" y="347" fill="#344054" font-family="Arial, sans-serif" font-size="8" font-weight="700">Today, 10:42 AM</text>
+    <text x="404" y="358" fill="#667085" font-family="Arial, sans-serif" font-size="7">Before migration</text>
+    <rect x="566" y="339" width="55" height="18" rx="5" fill="#ECFDF3"/>
+    <text x="593.5" y="351" fill="#07824E" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle">RESTORE</text>
+
+    <rect x="375" y="370" width="258" height="31" rx="7" fill="#fff"/>
+    <circle cx="391" cy="385.5" r="5" fill="#98A8BC"/>
+    <text x="404" y="384" fill="#344054" font-family="Arial, sans-serif" font-size="8" font-weight="700">Yesterday, 4:18 PM</text>
+    <text x="404" y="395" fill="#667085" font-family="Arial, sans-serif" font-size="7">Automatic safety backup</text>
+    <rect x="566" y="376" width="55" height="18" rx="5" fill="#ECFDF3"/>
+    <text x="593.5" y="388" fill="#07824E" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle">RESTORE</text>
+
+    <rect x="375" y="407" width="258" height="31" rx="7" fill="#fff"/>
+    <circle cx="391" cy="422.5" r="5" fill="#98A8BC"/>
+    <text x="404" y="421" fill="#344054" font-family="Arial, sans-serif" font-size="8" font-weight="700">Dec 10, 2026</text>
+    <text x="404" y="432" fill="#667085" font-family="Arial, sans-serif" font-size="7">Verified restore point</text>
+    <rect x="566" y="413" width="55" height="18" rx="5" fill="#ECFDF3"/>
+    <text x="593.5" y="425" fill="#07824E" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle">RESTORE</text>
+  </g>
+
+  <g>
+    <circle cx="595" cy="202" r="36" fill="#fff"/>
+    <circle cx="595" cy="202" r="29" fill="#F5B525"/>
+    <path d="M595 188a14 14 0 1 0 12 19" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m604 187 5 1-1 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M595 193v10l7 4" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="92" y="401" width="177" height="34" rx="10" fill="#fff" stroke="#E3EAF4"/>
+  <circle cx="111" cy="418" r="5" fill="#12B76A"/>
+  <text x="125" y="421" fill="#344054" font-family="Arial, sans-serif" font-size="9" font-weight="700">SAFETY BACKUP VERIFIED</text>
+</svg>
